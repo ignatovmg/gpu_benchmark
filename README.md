@@ -1,6 +1,6 @@
 # GPU LLM inference benchmark
 
-This was run using llm-benchmark and ollama (I spent almost 3$ on compute). For qwen-vl:32b context size had to be reduced to 16000 - didn't fit in memory otherwise.
+This was run using llm-benchmark and ollama and I spent almost 3$ on compute. For qwen-vl:32b context size had to be reduced to 16000 - didn't fit in memory otherwise.
 
 ## NVIDIA RTX PRO 6000 Blackwell Workstation Edition
 
